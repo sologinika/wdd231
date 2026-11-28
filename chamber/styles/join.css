@@ -79,7 +79,6 @@
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
 }
 
-
 fieldset {
     border: 1px solid var(--border-color);
     border-radius: 8px;
@@ -231,16 +230,6 @@ form textarea {
 .close-modal:focus-visible {
     outline: 3px solid var(--accent-color);
     outline-offset: 4px;
-}
-
-
-/* Individual Membership Colors */
-
-.np-card {
-    border-top-color: #008751;
-     border-top-color: #cd7f32;
-     border-top-color: #8c9ba8;
-     border-top-color: #f4b400;
 }
 /* ==================================
    INITIAL CARD ANIMATION
