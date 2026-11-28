@@ -1,11 +1,4 @@
 /* Discover page styles. Loaded after the chamber's shared stylesheets. */
-:root {
-  --discover-navy: #12355b;
-  --discover-gold: #d6a62e;
-  --discover-light: #f2f4f5;
-  --discover-charcoal: #252525;
-}
-
 .discover-main {
   width: min(1200px, 94%);
   margin: 0 auto;
@@ -21,7 +14,6 @@
 }
 
 .discover-intro h1 {
-  color: var(--discover-navy);
   margin: 0.3rem 0 0.8rem;
 }
 
@@ -56,7 +48,6 @@
 }
 
 .section-heading h2 {
-  color: var(--discover-navy);
   margin-bottom: 0.35rem;
 }
 
@@ -87,7 +78,6 @@
 }
 
 .attraction-card h2 {
-  color: var(--discover-navy);
   font-size: 1.2rem;
   line-height: 1.35;
   margin: 0 0 0.75rem;
