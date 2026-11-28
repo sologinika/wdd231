@@ -2,15 +2,12 @@
 .discover-main {
   width: min(1200px, 94%);
   margin: 0 auto;
-  padding: 1.5rem 0 3rem;
   color: var(--discover-charcoal);
 }
 
 .discover-intro {
-  padding: 2rem 1rem;
   text-align: center;
   background: var(--discover-light);
-  border-radius: 0.75rem;
 }
 
 .discover-intro h1 {
@@ -32,10 +29,8 @@
 
 .visit-message {
   margin: 1.25rem 0;
-  padding: 0.8rem 1rem;
   border-left: 5px solid var(--discover-gold);
   background: #fff8e6;
-  border-radius: 0.3rem;
 }
 
 .visit-message p {
@@ -51,28 +46,10 @@
   margin-bottom: 0.35rem;
 }
 
-.attractions-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  grid-template-areas:
-    "ariaria"
-    "war"
-    "bunker"
-    "river"
-    "akwete"
-    "juju"
-    "museum"
-    "amakama";
-  gap: 1.25rem;
-}
-
 .attraction-card {
   min-width: 0;
-  padding: 1rem;
   border: 1px solid #d6dce1;
-  border-radius: 0.7rem;
   background: #fff;
-  box-shadow: 0 2px 8px rgb(18 53 91 / 9%);
   display: flex;
   flex-direction: column;
 }
@@ -93,7 +70,6 @@
   width: 100%;
   aspect-ratio: 3 / 2;
   object-fit: cover;
-  border-radius: 0.4rem;
   transition: transform 250ms ease, filter 250ms ease, box-shadow 250ms ease;
 }
 
@@ -118,11 +94,9 @@
 
 .learn-more {
   align-self: flex-start;
-  padding: 0.65rem 1rem;
   color: #fff;
   background: var(--discover-navy);
   border: 0;
-  border-radius: 0.35rem;
   font: inherit;
   font-weight: 700;
   cursor: pointer;
@@ -138,9 +112,6 @@
 .attraction-dialog {
   width: min(560px, 90vw);
   border: 0;
-  border-radius: 0.7rem;
-  padding: 1.5rem;
-  box-shadow: 0 10px 40px rgb(0 0 0 / 30%);
 }
 
 .attraction-dialog::backdrop {
@@ -149,12 +120,6 @@
 
 .dialog-content {
   position: relative;
-  padding-top: 1rem;
-}
-
-.dialog-content h2 {
-  color: var(--discover-navy);
-  padding-right: 2rem;
 }
 
 .dialog-content p {
@@ -219,8 +184,7 @@
 /* Hover image effect for pointer devices on medium/large screens. */
 @media (hover: hover) and (pointer: fine) and (min-width: 641px) {
   .attraction-card figure {
-    overflow: hidden;
-    border-radius: 0.4rem;
+    overflow: hidden
   }
 
   .attraction-card img:hover {
