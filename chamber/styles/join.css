@@ -2,36 +2,9 @@
    JOIN PAGE GENERAL STYLING
 ================================== */
 
-:root {
-    --primary-color: #003366;
-    --secondary-color: #008751;
-    --accent-color: #f4b400;
-    --background-color: #f5f7fa;
-    --text-color: #222;
-    --white: #ffffff;
-    --border-color: #d6dce5;
-}
-
-
 * {
     box-sizing: border-box;
 }
-
-
-body {
-    font-family: "Roboto", sans-serif;
-    color: var(--text-color);
-    background-color: var(--background-color);
-    line-height: 1.6;
-}
-
-
-h1,
-h2,
-h3 {
-    font-family: "Montserrat", sans-serif;
-}
-
 
 /* ==================================
    JOIN HERO SECTION
@@ -65,15 +38,6 @@ h3 {
     max-width: 700px;
     margin: 15px auto;
 }
-
-
-.eyebrow {
-    color: var(--accent-color);
-    text-transform: uppercase;
-    letter-spacing: 2px;
-    font-weight: 700;
-}
-
 
 /* ==================================
    MEMBERSHIP SECTION
@@ -282,24 +246,10 @@ form textarea {
 
 .np-card {
     border-top-color: #008751;
+     border-top-color: #cd7f32;
+     border-top-color: #8c9ba8;
+     border-top-color: #f4b400;
 }
-
-
-.bronze-card {
-    border-top-color: #cd7f32;
-}
-
-
-.silver-card {
-    border-top-color: #8c9ba8;
-}
-
-
-.gold-card {
-    border-top-color: #f4b400;
-}
-
-
 /* ==================================
    INITIAL CARD ANIMATION
 ================================== */
@@ -392,13 +342,6 @@ form textarea {
 
 /* ==================================
    FOOTER
-================================== */
-
-.site-footer {
-    background-color: var(--primary-color);
-    color: var(--white);
-    padding: 35px 20px 15px;
-}
 
 
 .footer-content {
