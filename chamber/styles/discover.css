@@ -172,7 +172,7 @@
 /* Hover image effect for pointer devices on medium/large screens. */
 @media (hover: hover) and (pointer: fine) and (min-width: 641px) {
   .attraction-card figure {
-    overflow: hidden
+    overflow: hidden;
   }
 
   .attraction-card img:hover {

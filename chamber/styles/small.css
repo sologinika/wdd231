@@ -495,17 +495,6 @@ button:focus-visible {
 
 /* Global layout improvements */
 
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-}
-
-img {
-  max-width: 100%;
-  height: auto;
-}
-
 section {
   margin-bottom: 2rem;
 }

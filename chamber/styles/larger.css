@@ -1,68 +1,6 @@
 /* Wider screen layout */
 
-@media (min-width: 700px)
- {
-  .site-header { padding: .8rem max(2rem, calc((100% - 1100px) / 2)); }
-  .menu-toggle { display: none; }
-  .primary-nav {
-    display: flex;
-    align-items: center;
-    position: static;
-    padding: 0;
-    gap: .35rem;
-  }
-  .primary-nav a { padding: .65rem .8rem; }
-  .page-intro { padding-top: 3.2rem; }
-  .directory-toolbar {
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: end;
-  }
-  .members-grid { grid-template-columns: repeat(auto-fit, minmax(245px, 1fr)); }
-  .members-list .member-card {
-    grid-template-columns: 1.5fr 1.2fr 1.2fr 1fr;
-    align-items: center;
-    gap: 1rem;
-  }
-  .members-list .member-card h3 { margin: 0; }
-  .members-list .member-card .membership { margin: 0; }
-  .site-footer { grid-template-columns: 1fr 1fr;
-     align-items: start; }
-  .footer-development { border-top: 0; 
-    border-left: 1px solid #657087;
-     padding: 0 0 0 1.5rem; }
-}
-@media (min-width: 1000px) {
-  .members-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-}
-
-
-/* =========================================
-   TABLET AND DESKTOP LAYOUT
-   ========================================= */
-
 @media (min-width: 700px) {
-
-  /* Hero */
-  .hero img {
-    height: 500px;
-  }
-
-  /* Home page */
-  .home-grid {
-    grid-template-columns: 2fr 1fr;
-  }
-
-  /* Spotlights */
-  .spotlights-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-  .spotlight-card {
-    padding: 1.5rem;
-  }
-
-  /* Header */
   .site-header {
     padding: .8rem max(2rem, calc((100% - 1100px) / 2));
   }
@@ -79,19 +17,20 @@
     gap: .35rem;
   }
 
-  /* Page intro */
+  .primary-nav a {
+    padding: .65rem .8rem;
+  }
+
   .page-intro {
     padding-top: 3.2rem;
   }
 
-  /* Directory toolbar */
   .directory-toolbar {
     flex-direction: row;
     justify-content: space-between;
     align-items: end;
   }
 
-  /* Directory grid */
   .members-grid {
     grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
   }
@@ -102,15 +41,11 @@
     gap: 1rem;
   }
 
-  .members-list .member-card h3 {
-    margin: 0;
-  }
-
+  .members-list .member-card h3,
   .members-list .member-card .membership {
     margin: 0;
   }
 
-  /* Footer */
   .site-footer {
     grid-template-columns: 1fr 1fr;
     align-items: start;
@@ -122,7 +57,6 @@
     padding: 0 0 0 1.5rem;
   }
 
-  /* Home page hero */
   .hero img {
     height: 400px;
   }
@@ -131,19 +65,16 @@
     padding: 2rem;
   }
 
-  /* Home page main content */
   .home-grid {
     grid-template-columns: 2fr 1fr;
     align-items: start;
     gap: 2rem;
   }
 
-  /* Events */
   .events-section {
     min-height: 100%;
   }
 
-  /* Weather */
   #weather-forecast {
     grid-template-columns: repeat(3, 1fr);
   }
@@ -152,9 +83,17 @@
     padding: .7rem;
   }
 
-  /* Spotlights */
   .spotlights-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
+  .spotlight-card {
+    padding: 1.5rem;
+  }
+}
+
+@media (min-width: 1000px) {
+  .members-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
