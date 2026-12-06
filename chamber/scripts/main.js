@@ -1,13 +1,25 @@
 // Shared site behaviour: mobile navigation and footer dates.
-const menuButton = document.querySelector(".menu-toggle");
-const navigation = document.querySelector("#primary-navigation");
 
-if (menuButton && navigation) {
-  menuButton.addEventListener("click", () => {
-    const isOpen = navigation.classList.toggle("open");
-    menuButton.setAttribute("aria-expanded", String(isOpen));
-    menuButton.setAttribute("aria-label", isOpen ? "Close navigation menu" : "Open navigation menu");
-  });
+const menuButton = document.querySelector("#menu-button");
+const navMenu = document.querySelector("#nav-menu");
+
+if (menuButton && navMenu) {
+
+    menuButton.addEventListener("click", () => {
+
+        navMenu.classList.toggle("show");
+
+        const isOpen = navMenu.classList.contains("show");
+
+        menuButton.setAttribute("aria-expanded", isOpen);
+
+        menuButton.setAttribute(
+            "aria-label",
+            isOpen ? "Close navigation menu" : "Open navigation menu"
+        );
+
+    });
+
 }
 
 const yearElement = document.querySelector("#current-year");

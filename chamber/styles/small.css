@@ -83,16 +83,22 @@ body {
 }
 
 .primary-nav {
-  display: grid;
+  display: none;
   position: absolute;
   top: 100%;
   left: 0;
   right: 0;
   padding: .5rem 1rem 1rem;
   background: var(--navy);
+  z-index: 1000;
+}
+
+.primary-nav.show {
+  display: grid;
 }
 
 .primary-nav a {
+  color: var(--white);
   text-decoration: none;
   padding: .8rem .7rem;
   border-radius: 4px;
@@ -130,10 +136,9 @@ h3 {
   color: var(--navy);
   line-height: 1.2;
 }
-
 h1 {
   font-size: clamp(2rem, 7vw, 3rem);
-  margin-bottom: .7rem;
+  margin: 0 0 .7rem;
 }
 
 .page-intro > p:last-child {
@@ -195,13 +200,12 @@ button:focus-visible {
   grid-template-columns: 1fr;
   gap: 1rem;
 }
-
 .member-card {
   background: var(--white);
   border: 1px solid var(--border);
   border-radius: 8px;
   padding: 1.1rem;
-  box-shadow: 0 2px 7px #14213d;
+  box-shadow: 0 2px 8px rgba(20, 33, 61, 0.12);
   text-align: center;
 }
 
@@ -312,4 +316,203 @@ button:focus-visible {
 
 .footer-development p + p {
   margin-top: .3rem;
+}
+/* Weather */
+
+.weather-section {
+  text-align: center;
+}
+
+#current-weather {
+  display: grid;
+  gap: .5rem;
+  justify-items: center;
+  padding: 1rem;
+  background: #edf4fa;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+#current-weather h3 {
+  margin: 0;
+}
+
+.weather-temperature {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: var(--navy);
+}
+
+.weather-description {
+  color: var(--subtle-ink);
+  font-weight: 600;
+}
+
+.weather-icon {
+  font-size: 2.5rem;
+}
+
+#weather-forecast {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: .7rem;
+}
+
+.forecast-card {
+  padding: .8rem;
+  background: var(--stripe);
+  border-radius: 6px;
+  text-align: center;
+}
+
+.forecast-card h3 {
+  margin: 0 0 .5rem;
+  font-size: 1rem;
+}
+
+.forecast-card p {
+  margin: .2rem 0;
+}
+
+.forecast-high {
+  font-weight: 800;
+  color: var(--navy);
+}
+
+.forecast-low {
+  color: var(--muted);
+}
+
+.weather-error {
+  color: #9b1c1c;
+  padding: 1rem;
+}
+/* Company Spotlights */
+
+.spotlights-section {
+  margin: 2rem 0;
+}
+
+.spotlights-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.spotlight-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(20, 33, 61, 0.10);
+  transition: transform .2s ease;
+}
+
+.spotlight-card:hover {
+  transform: translateY(-3px);
+}
+
+.spotlight-card img {
+  width: 120px;
+  height: 80px;
+  object-fit: contain;
+  margin: 0 auto .8rem;
+}
+
+.spotlight-card h3 {
+  margin: .5rem 0;
+}
+
+.spotlight-card p {
+  margin: .3rem 0;
+}
+
+.spotlight-card a {
+  color: var(--link-blue);
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.spotlight-card .membership {
+  display: inline-block;
+  background: var(--badge-bg);
+  color: var(--badge-text);
+  padding: .25rem .7rem;
+  border-radius: 20px;
+  font-size: .8rem;
+  font-weight: 800;
+  margin: .5rem 0;
+}
+
+.spotlight-card .spotlight-description {
+  color: var(--description-ink);
+}
+/* Home Page Hero */
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  border-radius: 0 0 10px 10px;
+}
+
+.hero img {
+  display: block;
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.hero-content {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 1rem;
+  color: var(--white);
+  background: rgba(20, 33, 61, 0.60);
+}
+
+.hero-content h1 {
+  color: var(--white);
+  font-size: clamp(1.8rem, 5vw, 2.8rem);
+  margin-bottom: .7rem;
+}
+
+.hero-content p {
+  color: var(--white);
+  font-weight: 700;
+  margin-bottom: 1.2rem;
+}
+/* Global layout improvements */
+
+*,
+*::before,
+**::after {
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.page-main {
+  width: min(1100px, calc(100% - 2rem));
+  margin: 0 auto;
+}
+
+section {
+  margin-bottom: 2rem;
+}
+
+section h2 {
+  margin-bottom: 1rem;
+}
+
+p {
+  margin-top: 0;
 }
