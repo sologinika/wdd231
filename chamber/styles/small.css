@@ -136,6 +136,7 @@ h3 {
   color: var(--navy);
   line-height: 1.2;
 }
+
 h1 {
   font-size: clamp(2rem, 7vw, 3rem);
   margin: 0 0 .7rem;
@@ -200,6 +201,7 @@ button:focus-visible {
   grid-template-columns: 1fr;
   gap: 1rem;
 }
+
 .member-card {
   background: var(--white);
   border: 1px solid var(--border);
@@ -317,6 +319,7 @@ button:focus-visible {
 .footer-development p + p {
   margin-top: .3rem;
 }
+
 /* Weather */
 
 .weather-section {
@@ -387,6 +390,7 @@ button:focus-visible {
   color: #9b1c1c;
   padding: 1rem;
 }
+
 /* Company Spotlights */
 
 .spotlights-section {
@@ -448,6 +452,7 @@ button:focus-visible {
 .spotlight-card .spotlight-description {
   color: var(--description-ink);
 }
+
 /* Home Page Hero */
 
 .hero {
@@ -487,22 +492,18 @@ button:focus-visible {
   font-weight: 700;
   margin-bottom: 1.2rem;
 }
+
 /* Global layout improvements */
 
 *,
 *::before,
-**::after {
+*::after {
   box-sizing: border-box;
 }
 
 img {
   max-width: 100%;
   height: auto;
-}
-
-.page-main {
-  width: min(1100px, calc(100% - 2rem));
-  margin: 0 auto;
 }
 
 section {
