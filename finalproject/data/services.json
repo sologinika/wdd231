@@ -61,6 +61,7 @@
         "material": "Laterite",
         "application": "Site preparation",
         "capacity": "10 - 30 tonnes",
+        "image": "laterite.webp",
         "coverage": "South East Nigeria",
         "description": "Laterite delivery for filling, leveling and construction site preparation."
     },
@@ -71,6 +72,7 @@
         "material": "Laterite Fill",
         "application": "Land filling",
         "capacity": "10 - 30 tonnes",
+        "image": "laterite.webp",
         "coverage": "South East Nigeria",
         "description": "Transportation of laterite required for site filling and ground improvement."
     },
@@ -81,6 +83,7 @@
         "material": "Road Aggregates",
         "application": "Road construction",
         "capacity": "10 - 30 tonnes",
+        "image": "truck.webp",
         "coverage": "South East Nigeria",
         "description": "Haulage support for road construction and maintenance projects."
     },
@@ -91,6 +94,7 @@
         "material": "Quarry Materials",
         "application": "Civil engineering",
         "capacity": "10 - 30 tonnes",
+        "image": "granite.webp",
         "coverage": "South East Nigeria",
         "description": "Movement of quarry materials to infrastructure and building projects."
     },
@@ -101,6 +105,7 @@
         "material": "Concrete Aggregates",
         "application": "Concrete production",
         "capacity": "10 - 30 tonnes",
+        "image": "granite1.webp",
         "coverage": "South East Nigeria",
         "description": "Aggregate delivery for concrete batching and construction operations."
     },
@@ -121,6 +126,7 @@
         "material": "Construction Materials",
         "application": "Estate development",
         "capacity": "10 - 30 tonnes",
+        "image": "hero.webp",
         "coverage": "South East Nigeria",
         "description": "Material transportation support for housing and estate development."
     },
@@ -131,6 +137,7 @@
         "material": "Granite and Aggregates",
         "application": "Commercial construction",
         "capacity": "10 - 30 tonnes",
+        "image": "granite.webp",
         "coverage": "South East Nigeria",
         "description": "Haulage services for offices, shops and commercial developments."
     },
@@ -141,6 +148,7 @@
         "material": "Granite and Stone",
         "application": "Drainage construction",
         "capacity": "10 - 30 tonnes",
+        "image": "laterite.webp",
         "coverage": "South East Nigeria",
         "description": "Transportation of materials required for drainage infrastructure."
     },
@@ -161,6 +169,7 @@
         "material": "Construction Materials",
         "application": "Regional construction",
         "capacity": "10 - 30 tonnes",
+        "image": "truck.webp",
         "coverage": "South East Nigeria",
         "description": "Regional transportation of construction materials between project locations."
     },
@@ -171,6 +180,7 @@
         "material": "Bulk Granite",
         "application": "Large construction projects",
         "capacity": "20 - 30 tonnes",
+        "image": "granite1.webp",
         "coverage": "South East Nigeria",
         "description": "Bulk granite transportation for major construction and infrastructure projects."
     },
@@ -181,6 +191,7 @@
         "material": "Multiple Materials",
         "application": "Construction projects",
         "capacity": "Flexible",
+        "image": "truck.webp",
         "coverage": "South East Nigeria",
         "description": "Flexible haulage arrangements designed around individual construction projects."
     }
