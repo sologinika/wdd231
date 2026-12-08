@@ -88,7 +88,7 @@ function displayServices(services) {
                 No services match your selection.
             </p>
         `;
-
+ 
         return;
     }
 
